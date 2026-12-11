@@ -1,4 +1,4 @@
-const VERSION = "gongke-2026-12-11-backup-offline-v2";
+const VERSION = "gongke-2026-12-11-homework-dates-v3";
 const scope = self.registration.scope;
 const versionURL = new URL("version.json", scope).href;
 const pages = ["", "homework", "exams", "activities", "review", "settings"];
